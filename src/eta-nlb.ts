@@ -1,12 +1,22 @@
 import { NLB_STOPS } from "./nlb";
-import type { EtaInfo, EtaService, NlbStop, RouteInfo, StopInfo } from "./types";
+import type { EtaInfo, EtaService, NlbRoute, NlbRouteStop, NlbStop, RouteInfo, StopInfo } from "./types";
 import { fetchJson, formatEtaDisplay } from "./api-utils";
+
+// NLB timestamps are Hong Kong local time with no offset (e.g. "2026-12-21 03:00:58").
+// Left like that, dayjs reads them in the device's timezone. Tag them with +08:00 so they
+// are the right instant anywhere, like the ISO timestamps from the other companies.
+// (Hong Kong has no daylight saving time, so the offset never changes.)
+function nlbTimestampToIso(timestamp: string): string {
+    const match = /^(\d{4}-\d{2}-\d{2})[T ](\d{2}:\d{2}:\d{2})$/.exec(timestamp);
+    return match ? `${match[1]}T${match[2]}+08:00` : timestamp;
+}
 
 const etaNlb: EtaService = {
     async getRoutes(): Promise<RouteInfo[]> {
         const data = await fetchJson(`https://rt.data.gov.hk/v2/transport/nlb/route.php?action=list`);
-        return (data.routes as Record<string, string>[]).map((routeInfo) => ({
-            routeId: routeInfo.routeId,
+        // routeId is a number in the API response; the app expects string IDs
+        return (data.routes as NlbRoute[]).map((routeInfo) => ({
+            routeId: String(routeInfo.routeId),
             route: routeInfo.routeNo,
             bound: "",
             service_type: "",
@@ -34,14 +44,14 @@ const etaNlb: EtaService = {
 
     async getRoute(route: string, _dir: string, _serviceType: string): Promise<RouteInfo | null> {
         const data = await fetchJson(`https://rt.data.gov.hk/v2/transport/nlb/route.php?action=list`);
-        const routeInfo = (data.routes as Record<string, string>[]).find((r) => r.routeId === route);
+        const routeInfo = (data.routes as NlbRoute[]).find((r) => String(r.routeId) === route);
 
         if (!routeInfo) {
             return null;
         }
 
         return {
-            routeId: routeInfo.routeId,
+            routeId: String(routeInfo.routeId),
             route: routeInfo.routeNo,
             bound: "",
             service_type: "",
@@ -80,9 +90,8 @@ const etaNlb: EtaService = {
         const data = await fetchJson(
             `https://rt.data.gov.hk/v2/transport/nlb/stop.php?action=list&routeId=${route}`
         );
-        return (data.stops as Record<string, string>[]).map((stop, index) => ({
-            stop: stop.stopId,
-            route: stop.route,
+        return (data.stops as NlbRouteStop[]).map((stop, index) => ({
+            stop: String(stop.stopId),
             bound: "",
             service_type: "",
             seq: index,
@@ -112,11 +121,11 @@ const etaNlb: EtaService = {
             dest_sc: "",
             dest_en: "",
             eta_seq: index,
-            eta: e.estimatedArrivalTime,
+            eta: nlbTimestampToIso(e.estimatedArrivalTime),
             rmk_tc: "",
             rmk_sc: "",
             rmk_en: "",
-            data_timestamp: e.generateTime,
+            data_timestamp: nlbTimestampToIso(e.generateTime),
         }));
     },
 
