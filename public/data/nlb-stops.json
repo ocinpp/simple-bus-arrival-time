@@ -2223,6 +2223,17 @@
     "longitude": "113.94941000"
   },
   {
+    "stopId": "316",
+    "stopName_c": "東涌港鐵站",
+    "stopName_s": "东涌港铁站",
+    "stopName_e": "Tung Chung MTR Station",
+    "stopLocation_c": "達東路",
+    "stopLocation_s": "达东路",
+    "stopLocation_e": "Tat Tung Road",
+    "latitude": "22.28961300",
+    "longitude": "113.94021000"
+  },
+  {
     "stopId": "317",
     "stopName_c": "東涌達東路巴士總站",
     "stopName_s": "东涌达东路巴士总站",
@@ -2367,6 +2378,83 @@
     "longitude": "113.94672800"
   },
   {
+    "stopId": "331",
+    "stopName_c": "裕雅苑",
+    "stopName_s": "裕雅苑",
+    "stopName_e": "Yu Nga Court",
+    "stopLocation_c": "怡東路",
+    "stopLocation_s": "怡东路",
+    "stopLocation_e": "Yi Tung Road",
+    "latitude": "22.29655600",
+    "longitude": "113.94848200"
+  },
+  {
+    "stopId": "332",
+    "stopName_c": "東涌站巴士總站",
+    "stopName_s": "东涌站巴士总站",
+    "stopName_e": "Tung Chung Station Bus Terminus",
+    "stopLocation_c": "達東路",
+    "stopLocation_s": "达东路",
+    "stopLocation_e": "Tat Tung Road",
+    "latitude": "22.28986200",
+    "longitude": "113.93961600"
+  },
+  {
+    "stopId": "333",
+    "stopName_c": "東涌世茂喜來登酒店",
+    "stopName_s": "东涌世茂喜来登酒店",
+    "stopName_e": "Sheraton Hong Kong Tung Chung Hotel",
+    "stopLocation_c": "怡東路",
+    "stopLocation_s": "怡东路",
+    "stopLocation_e": "Yi Tung Road",
+    "latitude": "22.29542800",
+    "longitude": "113.94673200"
+  },
+  {
+    "stopId": "334",
+    "stopName_c": "東涌世茂喜來登酒店",
+    "stopName_s": "东涌世茂喜来登酒店",
+    "stopName_e": "Sheraton Hong Kong Tung Chung Hotel",
+    "stopLocation_c": "怡東路",
+    "stopLocation_s": "怡东路",
+    "stopLocation_e": "Yi Tung Road",
+    "latitude": "22.29547400",
+    "longitude": "113.94672800"
+  },
+  {
+    "stopId": "335",
+    "stopName_c": "航天城交通總匯",
+    "stopName_s": "航天城交通总汇",
+    "stopName_e": "Skycity Transport Terminal",
+    "stopLocation_c": "航天城",
+    "stopLocation_s": "航天城",
+    "stopLocation_e": "航天城",
+    "latitude": "22.31681100",
+    "longitude": "113.94162700"
+  },
+  {
+    "stopId": "338",
+    "stopName_c": "裕泰苑(松仁路)",
+    "stopName_s": "裕泰苑(松仁路)",
+    "stopName_e": "Yu Tai Court (Chung Yan Road)",
+    "stopLocation_c": "松仁路",
+    "stopLocation_s": "松仁路",
+    "stopLocation_e": "Chung Yan Road",
+    "latitude": "22.28019400",
+    "longitude": "113.94030600"
+  },
+  {
+    "stopId": "339",
+    "stopName_c": "欣澳站",
+    "stopName_s": "欣澳站",
+    "stopName_e": "Sunny Bay Station",
+    "stopLocation_c": "欣澳站",
+    "stopLocation_s": "欣澳站",
+    "stopLocation_e": "Sunny Bay Station",
+    "latitude": "22.33277840",
+    "longitude": "114.02855728"
+  },
+  {
     "stopId": "34",
     "stopName_c": "下橫壟",
     "stopName_s": "下横垄",
@@ -2376,6 +2464,61 @@
     "stopLocation_e": "South Lantau Road",
     "latitude": "22.22230500",
     "longitude": "113.91974100"
+  },
+  {
+    "stopId": "340",
+    "stopName_c": "東涌社區聯絡中心",
+    "stopName_s": "东涌社区联络中心",
+    "stopName_e": "Tung Chung Community Liaison Centre",
+    "stopLocation_c": "東涌海濱路",
+    "stopLocation_s": "东涌海滨路",
+    "stopLocation_e": "Tung Chung Waterfront Road",
+    "latitude": "22.29381023",
+    "longitude": "113.94377257"
+  },
+  {
+    "stopId": "341",
+    "stopName_c": "匯東街",
+    "stopName_s": "汇东街",
+    "stopName_e": "Wui Tung Street",
+    "stopLocation_c": "匯東街",
+    "stopLocation_s": "汇东街",
+    "stopLocation_e": "Wui Tung Street",
+    "latitude": "22.29936492",
+    "longitude": "113.95191068"
+  },
+  {
+    "stopId": "342",
+    "stopName_c": "匯東街",
+    "stopName_s": "汇东街",
+    "stopName_e": "Wui Tung Street",
+    "stopLocation_c": "匯東街",
+    "stopLocation_s": "汇东街",
+    "stopLocation_e": "Wui Tung Street",
+    "latitude": "22.29933639",
+    "longitude": "113.95193348"
+  },
+  {
+    "stopId": "343",
+    "stopName_c": "翔東邨翔月樓",
+    "stopName_s": "翔东邨翔月楼",
+    "stopName_e": "Cheung Yuet House, Cheung Tung Estate",
+    "stopLocation_c": "翔東邨",
+    "stopLocation_s": "翔东邨",
+    "stopLocation_e": "Cheung Tung Estate",
+    "latitude": "22.29796880",
+    "longitude": "113.95392066"
+  },
+  {
+    "stopId": "349",
+    "stopName_c": "翔東邨",
+    "stopName_s": "翔东邨",
+    "stopName_e": "Cheung Tung Estate",
+    "stopLocation_c": "翔東邨",
+    "stopLocation_s": "翔东邨",
+    "stopLocation_e": "翔東邨",
+    "latitude": "22.29714400",
+    "longitude": "113.95211300"
   },
   {
     "stopId": "35",
@@ -2389,6 +2532,116 @@
     "longitude": "113.91605900"
   },
   {
+    "stopId": "350",
+    "stopName_c": "翔東邨",
+    "stopName_s": "翔东邨",
+    "stopName_e": "Cheung Tung Estate",
+    "stopLocation_c": "翔東邨",
+    "stopLocation_s": "翔东邨",
+    "stopLocation_e": "Cheung Tung Estate",
+    "latitude": "22.29714400",
+    "longitude": "113.95211300"
+  },
+  {
+    "stopId": "351",
+    "stopName_c": "烏溪沙站",
+    "stopName_s": "乌溪沙站",
+    "stopName_e": "Wu Kai Sha Station",
+    "stopLocation_c": "烏溪沙站",
+    "stopLocation_s": "乌溪沙站",
+    "stopLocation_e": "Wu Kai Sha Station",
+    "latitude": "22.42828254",
+    "longitude": "114.24313291"
+  },
+  {
+    "stopId": "352",
+    "stopName_c": "利安邨",
+    "stopName_s": "利安邨",
+    "stopName_e": "Lee On Estate",
+    "stopLocation_c": "西沙路",
+    "stopLocation_s": "西沙路",
+    "stopLocation_e": "Sai Sha Road",
+    "latitude": "22.42737674",
+    "longitude": "114.24057336"
+  },
+  {
+    "stopId": "353",
+    "stopName_c": "富寶花園",
+    "stopName_s": "富宝花园",
+    "stopName_e": "Saddle Ridge Garden",
+    "stopLocation_c": "西沙路",
+    "stopLocation_s": "西沙路",
+    "stopLocation_e": "Sai Sha Road",
+    "latitude": "22.42555088",
+    "longitude": "114.23557936"
+  },
+  {
+    "stopId": "354",
+    "stopName_c": "馬鞍山市中心",
+    "stopName_s": "马鞍山市中心",
+    "stopName_e": "Ma On Shan Town Centre",
+    "stopLocation_c": "西沙路",
+    "stopLocation_s": "西沙路",
+    "stopLocation_e": "Sai Sha Road",
+    "latitude": "22.42452957",
+    "longitude": "114.23161476"
+  },
+  {
+    "stopId": "355",
+    "stopName_c": "福安花園",
+    "stopName_s": "福安花园",
+    "stopName_e": "Fok On Garden",
+    "stopLocation_c": "西沙路",
+    "stopLocation_s": "西沙路",
+    "stopLocation_e": "Sai Sha Road",
+    "latitude": "22.42304356",
+    "longitude": "114.22830905"
+  },
+  {
+    "stopId": "356",
+    "stopName_c": "耀安邨",
+    "stopName_s": "耀安邨",
+    "stopName_e": "Yiu On Estate",
+    "stopLocation_c": "恆康街",
+    "stopLocation_s": "恒康街",
+    "stopLocation_e": "Hang On Street",
+    "latitude": "22.42098600",
+    "longitude": "114.22960321"
+  },
+  {
+    "stopId": "357",
+    "stopName_c": "耀安邨耀謙樓",
+    "stopName_s": "耀安邨耀谦楼",
+    "stopName_e": "Yiu Him House, Yiu On Estate",
+    "stopLocation_c": "恆康街",
+    "stopLocation_s": "恒康街",
+    "stopLocation_e": "Hang On Street",
+    "latitude": "22.41784861",
+    "longitude": "114.23111059"
+  },
+  {
+    "stopId": "358",
+    "stopName_c": "錦駿苑",
+    "stopName_s": "锦骏苑",
+    "stopName_e": "Kam Chun Court",
+    "stopLocation_c": "馬鞍山路",
+    "stopLocation_s": "马鞍山路",
+    "stopLocation_e": "Ma On Shan Road",
+    "latitude": "22.41334569",
+    "longitude": "114.22688000"
+  },
+  {
+    "stopId": "359",
+    "stopName_c": "馬料水公眾碼頭",
+    "stopName_s": "马料水公众码头",
+    "stopName_e": "Ma Liu Shui Public Pier",
+    "stopLocation_c": "科學園路",
+    "stopLocation_s": "科学园路",
+    "stopLocation_e": "Science Park Road",
+    "latitude": "22.41594119",
+    "longitude": "114.21373468"
+  },
+  {
     "stopId": "36",
     "stopName_c": "水口村",
     "stopName_s": "水口村",
@@ -2398,6 +2651,116 @@
     "stopLocation_e": "South Lantau Road",
     "latitude": "22.22098931",
     "longitude": "113.91431800"
+  },
+  {
+    "stopId": "360",
+    "stopName_c": "水上活動中心",
+    "stopName_s": "水上活动中心",
+    "stopName_e": "Water Sports Centre",
+    "stopLocation_c": "科學園路",
+    "stopLocation_s": "科学园路",
+    "stopLocation_e": "Science Park Road",
+    "latitude": "22.41874512",
+    "longitude": "114.21403458"
+  },
+  {
+    "stopId": "361",
+    "stopName_c": "香港生物科技研究院",
+    "stopName_s": "香港生物科技研究院",
+    "stopName_e": "Hong Kong Institute of Biotechnology",
+    "stopLocation_c": "科學園路",
+    "stopLocation_s": "科学园路",
+    "stopLocation_e": "Science Park Road",
+    "latitude": "22.42304151",
+    "longitude": "114.21386540"
+  },
+  {
+    "stopId": "362",
+    "stopName_c": "科學園第一期",
+    "stopName_s": "科学园第一期",
+    "stopName_e": "Science Park Phase 1",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.42425175",
+    "longitude": "114.21138823"
+  },
+  {
+    "stopId": "363",
+    "stopName_c": "科研路",
+    "stopName_s": "科研路",
+    "stopName_e": "Fo Yin Road",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.42661712",
+    "longitude": "114.20795718"
+  },
+  {
+    "stopId": "364",
+    "stopName_c": "雲匯",
+    "stopName_s": "云汇",
+    "stopName_e": "St Martin",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.42941848",
+    "longitude": "114.20351042"
+  },
+  {
+    "stopId": "365",
+    "stopName_c": "白石角",
+    "stopName_s": "白石角",
+    "stopName_e": "Pak Shek Kok",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.43146911",
+    "longitude": "114.20146355"
+  },
+  {
+    "stopId": "366",
+    "stopName_c": "白石角變電站",
+    "stopName_s": "白石角变电站",
+    "stopName_e": "Pak Shek Kok Substation",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.43390206",
+    "longitude": "114.20081483"
+  },
+  {
+    "stopId": "367",
+    "stopName_c": "廣福邨廣智樓",
+    "stopName_s": "广福邨广智楼",
+    "stopName_e": "Kwong Chi House Kwong Fuk Estate",
+    "stopLocation_c": "南運路",
+    "stopLocation_s": "南运路",
+    "stopLocation_e": "Nam Wan Road",
+    "latitude": "22.44991145",
+    "longitude": "114.17198978"
+  },
+  {
+    "stopId": "368",
+    "stopName_c": "廣福球場",
+    "stopName_s": "广福球场",
+    "stopName_e": "Kwong Fuk Playground",
+    "stopLocation_c": "南運路",
+    "stopLocation_s": "南运路",
+    "stopLocation_e": "Nam Wan Road",
+    "latitude": "22.44778807",
+    "longitude": "114.17209240"
+  },
+  {
+    "stopId": "369",
+    "stopName_c": "廣福邨",
+    "stopName_s": "广福邨",
+    "stopName_e": "Kwong Fuk Estate",
+    "stopLocation_c": "大埔公路元洲仔段",
+    "stopLocation_s": "大埔公路元洲仔段",
+    "stopLocation_e": "Tai Po Road - Yuen Chau Tsai",
+    "latitude": "22.44652956",
+    "longitude": "114.17353082"
   },
   {
     "stopId": "37",
@@ -2411,6 +2774,116 @@
     "longitude": "113.91037000"
   },
   {
+    "stopId": "370",
+    "stopName_c": "新田運輸交匯處",
+    "stopName_s": "新田运输交汇处",
+    "stopName_e": "San Tin Public Transport Interchange",
+    "stopLocation_c": "新田",
+    "stopLocation_s": "新田",
+    "stopLocation_e": "San Tin",
+    "latitude": "22.50304074",
+    "longitude": "114.08236259"
+  },
+  {
+    "stopId": "371",
+    "stopName_c": "皇崗口岸",
+    "stopName_s": "皇岗口岸",
+    "stopName_e": "Huanggang Port",
+    "stopLocation_c": "皇崗口岸",
+    "stopLocation_s": "皇岗口岸",
+    "stopLocation_e": "Huanggang Port",
+    "latitude": "22.52256700",
+    "longitude": "114.06858300"
+  },
+  {
+    "stopId": "372",
+    "stopName_c": "皇崗口岸",
+    "stopName_s": "皇岗口岸",
+    "stopName_e": "Huanggang Port",
+    "stopLocation_c": "皇崗口岸",
+    "stopLocation_s": "皇岗口岸",
+    "stopLocation_e": "Huanggang Port",
+    "latitude": "22.52256700",
+    "longitude": "114.06858300"
+  },
+  {
+    "stopId": "373",
+    "stopName_c": "廣福邨",
+    "stopName_s": "广福邨",
+    "stopName_e": "Kwong Fuk Estate",
+    "stopLocation_c": "廣福邨",
+    "stopLocation_s": "广福邨",
+    "stopLocation_e": "Kwong Fuk Estate",
+    "latitude": "22.44638388",
+    "longitude": "114.17302870"
+  },
+  {
+    "stopId": "374",
+    "stopName_c": "廣福球場",
+    "stopName_s": "广福球场",
+    "stopName_e": "Kwong Fuk Playground",
+    "stopLocation_c": "南運路",
+    "stopLocation_s": "南运路",
+    "stopLocation_e": "Nam Wan Road",
+    "latitude": "22.44770830",
+    "longitude": "114.17186782"
+  },
+  {
+    "stopId": "375",
+    "stopName_c": "林村河",
+    "stopName_s": "林村河",
+    "stopName_e": "Lam Tsuen River",
+    "stopLocation_c": "南運路",
+    "stopLocation_s": "南运路",
+    "stopLocation_e": "Nam Wan Road",
+    "latitude": "22.44972808",
+    "longitude": "114.17171048"
+  },
+  {
+    "stopId": "376",
+    "stopName_c": "白石角變電站",
+    "stopName_s": "白石角变电站",
+    "stopName_e": "Pak Shek Kok Substation",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.43477732",
+    "longitude": "114.20148160"
+  },
+  {
+    "stopId": "377",
+    "stopName_c": "天賦海灣",
+    "stopName_s": "天赋海湾",
+    "stopName_e": "Providence Bay",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.43182247",
+    "longitude": "114.20141646"
+  },
+  {
+    "stopId": "378",
+    "stopName_c": "雲匯",
+    "stopName_s": "云汇",
+    "stopName_e": "St Martin",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.42960512",
+    "longitude": "114.20366736"
+  },
+  {
+    "stopId": "379",
+    "stopName_c": "創新路",
+    "stopName_s": "创新路",
+    "stopName_e": "Chong San Road",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.42871495",
+    "longitude": "114.20512672"
+  },
+  {
     "stopId": "38",
     "stopName_c": "水口直升機場",
     "stopName_s": "水口直升机场",
@@ -2422,6 +2895,116 @@
     "longitude": "113.90806300"
   },
   {
+    "stopId": "380",
+    "stopName_c": "科研路",
+    "stopName_s": "科研路",
+    "stopName_e": "Fo Yin Road",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.42626316",
+    "longitude": "114.20886416"
+  },
+  {
+    "stopId": "381",
+    "stopName_c": "科學園第一期",
+    "stopName_s": "科学园第一期",
+    "stopName_e": "Science Park Phase 1",
+    "stopLocation_c": "創新路",
+    "stopLocation_s": "创新路",
+    "stopLocation_e": "Chong San Road",
+    "latitude": "22.42444377",
+    "longitude": "114.21153189"
+  },
+  {
+    "stopId": "382",
+    "stopName_c": "香港生物科技研究院",
+    "stopName_s": "香港生物科技研究院",
+    "stopName_e": "Hong Kong Institute of Biotechnology",
+    "stopLocation_c": "科學園路",
+    "stopLocation_s": "科学园路",
+    "stopLocation_e": "Science Park Road",
+    "latitude": "22.42276080",
+    "longitude": "114.21416952"
+  },
+  {
+    "stopId": "383",
+    "stopName_c": "水上活動中心",
+    "stopName_s": "水上活动中心",
+    "stopName_e": "Water Sports Centre",
+    "stopLocation_c": "科學園路",
+    "stopLocation_s": "科学园路",
+    "stopLocation_e": "Science Park Road",
+    "latitude": "22.41868961",
+    "longitude": "114.21426129"
+  },
+  {
+    "stopId": "384",
+    "stopName_c": "馬料水公眾碼頭",
+    "stopName_s": "马料水公众码头",
+    "stopName_e": "Ma Liu Shui Public Pier",
+    "stopLocation_c": "科學園路",
+    "stopLocation_s": "科学园路",
+    "stopLocation_e": "Science Park Road",
+    "latitude": "22.41614549",
+    "longitude": "114.21391280"
+  },
+  {
+    "stopId": "385",
+    "stopName_c": "錦駿苑",
+    "stopName_s": "锦骏苑",
+    "stopName_e": "Kam Chun Court",
+    "stopLocation_c": "馬鞍山路",
+    "stopLocation_s": "马鞍山路",
+    "stopLocation_e": "Ma On Shan Road",
+    "latitude": "22.41186791",
+    "longitude": "114.22410685"
+  },
+  {
+    "stopId": "386",
+    "stopName_c": "恆安邨",
+    "stopName_s": "恒安邨",
+    "stopName_e": "Heng On Estate",
+    "stopLocation_c": "恆康街",
+    "stopLocation_s": "恒康街",
+    "stopLocation_e": "Heng On Street",
+    "latitude": "22.41797667",
+    "longitude": "114.23047448"
+  },
+  {
+    "stopId": "387",
+    "stopName_c": "馬鞍山運動場",
+    "stopName_s": "马鞍山运动场",
+    "stopName_e": "Ma On Shan Sports Ground",
+    "stopLocation_c": "恆康街",
+    "stopLocation_s": "恒康街",
+    "stopLocation_e": "Hang On Street",
+    "latitude": "22.42178644",
+    "longitude": "114.22854914"
+  },
+  {
+    "stopId": "388",
+    "stopName_c": "福安花園",
+    "stopName_s": "福安花园",
+    "stopName_e": "Fok On Garden",
+    "stopLocation_c": "西沙路",
+    "stopLocation_s": "西沙路",
+    "stopLocation_e": "Sai Sha Road",
+    "latitude": "22.42358238",
+    "longitude": "114.22826077"
+  },
+  {
+    "stopId": "389",
+    "stopName_c": "海柏花園",
+    "stopName_s": "海柏花园",
+    "stopName_e": "Bayshore Towers",
+    "stopLocation_c": "西沙路",
+    "stopLocation_s": "西沙路",
+    "stopLocation_e": "Sai Sha Road",
+    "latitude": "22.42503594",
+    "longitude": "114.23150585"
+  },
+  {
     "stopId": "39",
     "stopName_c": "石壁警崗",
     "stopName_s": "石壁警岗",
@@ -2431,6 +3014,39 @@
     "stopLocation_e": "South Lantau Road",
     "latitude": "22.22586200",
     "longitude": "113.89772000"
+  },
+  {
+    "stopId": "390",
+    "stopName_c": "雅典居",
+    "stopName_s": "雅典居",
+    "stopName_e": "Villa Athena",
+    "stopLocation_c": "西沙路",
+    "stopLocation_s": "西沙路",
+    "stopLocation_e": "Sai Sha Road",
+    "latitude": "22.42591696",
+    "longitude": "114.23638938"
+  },
+  {
+    "stopId": "391",
+    "stopName_c": "利安邨",
+    "stopName_s": "利安邨",
+    "stopName_e": "Lee On Estate",
+    "stopLocation_c": "西沙路",
+    "stopLocation_s": "西沙路",
+    "stopLocation_e": "Sai Sha Road",
+    "latitude": "22.42760012",
+    "longitude": "114.24030327"
+  },
+  {
+    "stopId": "392",
+    "stopName_c": "烏溪沙站",
+    "stopName_s": "乌溪沙站",
+    "stopName_e": "Wu Kai Sha Station",
+    "stopLocation_c": "西沙路",
+    "stopLocation_s": "西沙路",
+    "stopLocation_e": "Sai Sha Road",
+    "latitude": "22.42829529",
+    "longitude": "114.24313286"
   },
   {
     "stopId": "4",

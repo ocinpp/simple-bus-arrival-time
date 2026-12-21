@@ -84,3 +84,20 @@ export interface NlbStop {
   longitude: string;
 }
 
+// Shapes returned by the NLB open API (rt.data.gov.hk/v2/transport/nlb).
+// Note the API sends routeId/stopId as numbers, unlike the other companies.
+export interface NlbRoute {
+  routeId: number;
+  routeNo: string;
+  routeName_c: string;
+  routeName_s: string;
+  routeName_e: string;
+}
+
+export interface NlbRouteStop {
+  stopId: number;
+  stopName_c: string;
+  stopName_s: string;
+  stopName_e: string;
+}
+
